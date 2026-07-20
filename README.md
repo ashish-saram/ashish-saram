@@ -6,8 +6,15 @@ For inquiries, please email me at  👉 ✉️ **ashish140801@gmail.com** 😊�
 - 🌱 **I’m currently learning:** Enter your tech here
 - 👯 **I’m looking to collaborate on:** Enter your project name and info
 - 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** ashish140801@gmail.com
+
+### 💬 Ask me about:
+* 🛠️ **Data Tools** – Working with Python (Pandas, NumPy), Excel, SQL databases, and data visualization.
+* 🧠 **AI Capabilities** – Leveraging large language models (LLMs), prompt engineering, and machine learning basics.
+* 📉 **Statistical Logic** – Applying mathematical and analytical thinking to solve real-world data problems.
+* 🌿 **Version Control** – Managing data science projects, notebooks, and collaborative code using Git.
+
+
+- 💼 **Find me on:** https://www.linkedin.com/in/saram-ashish/
 - 😄 **Pronouns:** Ashish
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
